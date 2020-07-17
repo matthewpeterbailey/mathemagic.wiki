@@ -1,4 +1,4 @@
-## mathemagic
+## Documentation
 
 **mathemagic** is a mathematics and statistics library which comes with a range of built-in functions and constants to help you perform calculations.
 
