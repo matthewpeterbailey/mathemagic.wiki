@@ -1,0 +1,2 @@
+## Documentation: mathemagic
+
