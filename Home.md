@@ -14,7 +14,7 @@ Here you can explore our documentation for each individual function and constant
 * areaFromRadius
 * perimeterFromRadius
 * square
-* [intersect](https://github.com/matthewpeterbailey/mathemagic/wiki/Intersect)
+* [intersect](https://github.com/matthewpeterbailey/mathemagic/wiki/intersect)
 
 ### Statistics
 * mean
