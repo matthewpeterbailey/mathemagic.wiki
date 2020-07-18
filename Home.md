@@ -4,10 +4,24 @@
 
 Here you can explore our documentation for each individual function and constant. 
 
-### [Constants](https://github.com/matthewpeterbailey/mathemagic/wiki/Constants)
+
 ### Core functions
+* min
+* max
+* sum
 
 ### Geometry
-* [Intersect](https://github.com/matthewpeterbailey/mathemagic/wiki/Intersect)
+* areaFromRadius
+* perimeterFromRadius
+* square
+* [intersect](https://github.com/matthewpeterbailey/mathemagic/wiki/Intersect)
 
 ### Statistics
+* mean
+* median
+* mode
+* standardDeviation (sd)
+* variance (var)
+* stats
+
+### [Constants](https://github.com/matthewpeterbailey/mathemagic/wiki/Constants)
