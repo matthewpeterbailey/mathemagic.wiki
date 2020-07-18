@@ -4,4 +4,10 @@
 
 Here you can explore our documentation for each individual function and constant. 
 
-* [Constants](https://github.com/matthewpeterbailey/mathemagic/wiki/Constants)
+### [Constants](https://github.com/matthewpeterbailey/mathemagic/wiki/Constants)
+### Core functions
+
+### Geometry
+* [Intersect](https://github.com/matthewpeterbailey/mathemagic/wiki/Intersect)
+
+### Statistics
