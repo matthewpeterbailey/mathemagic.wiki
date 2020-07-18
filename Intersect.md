@@ -1,0 +1,1 @@
+Determine whether 2 straight line segments have an intersection, at which point this intersection lies and whether it lies on each line. 
