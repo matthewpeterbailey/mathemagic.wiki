@@ -6,7 +6,7 @@ Here you can explore our documentation for each individual function and constant
 
 
 ### Core functions
-* min
+* [min](https://github.com/matthewpeterbailey/mathemagic/wiki/min)
 * max
 * sum
 
